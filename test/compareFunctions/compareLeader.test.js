@@ -14,7 +14,7 @@ testCheckBibliographicLevel();
 // Fixture metadata may carry an `options` object (checkPreference,
 // record1External, record2External) which is spread into the call.
 //
-// Deliberately NOT covered (unreachable dead code, see zoo/test-coverage-plan.md):
+// Deliberately NOT covered (unreachable dead code):
 // - getPrepublicationLevel lines 33-37: record.get(regex) returns [] for a
 //   record without 500/594 fields (an array is truthy), so the falsy
 //   `if (fields)` side can never execute for a valid MarcRecord.

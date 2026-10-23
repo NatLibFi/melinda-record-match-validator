@@ -12,7 +12,7 @@ import {
 } from '../../src/collectFunctions/collectUtils.js';
 
 // Direct unit tests for the branches in collectUtils.js that the existing
-// collect tests never reach (see zoo/test-coverage-plan.md step 8, item 10).
+// collect tests never reach.
 
 const minimalRecord = new MarcRecord({
   leader: '01092cas a22003494i 4500',
@@ -67,7 +67,7 @@ test('stripPunc removes a trailing punctuation character or " +"/" ="/" ;"/" :"/
 
 test('removeExtraSpaces collapses a run of consecutive spaces to one', () => {
   // NB: the source regex (/ +/u, no 'g' flag) only replaces the FIRST run
-  // of spaces — see zoo/work-log-2026-09-25.md Batch 8.
+  // of spaces.
   assert.equal(removeExtraSpaces('a   b  c'), 'a b  c');
   assert.equal(removeExtraSpaces('a b'), 'a b');
 });

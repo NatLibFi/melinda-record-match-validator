@@ -14,8 +14,7 @@ testDvd();
 testAudio();
 
 // Unit-layer coverage for the sanity-check fallback branches that the
-// index-level E2E fixtures (Daisy_*, 007_BluRay_vs_007_DVD) do not reach
-// (see zoo/test-coverage-plan.md step 8, item 12).
+// index-level E2E fixtures (Daisy_*, 007_BluRay_vs_007_DVD) do not reach.
 
 function testIsbnQualifier() {
   generateTests({

@@ -33,8 +33,8 @@ function callback({getFixture, record1External, record2External}) {
 }
 
 // Direct (non-fixture) tests for makeComparisons() edge paths that fixugen
-// fixtures cannot express (they always pass real records and the default task
-// tables; see zoo/test-coverage-plan.md step 7).
+// fixtures cannot express (they always pass real records and the default
+// task tables).
 
 const minimalRecord = {
   leader: '01092cas a22003494i 4500',
