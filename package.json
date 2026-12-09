@@ -1,6 +1,6 @@
 {
   "name": "@natlibfi/melinda-record-match-validator",
-  "version": "4.1.0",
+  "version": "4.1.1-alpha.2",
   "description": "Validates if two records matched by melinda-record-matching can be merged and sets merge priority",
   "main": "dist/index.js",
   "repository": {
@@ -54,6 +54,7 @@
     "eslint": "^10.11.0"
   },
   "overrides": {
-    "nanoid": "^3.3.8"
+    "nanoid": "^3.3.8",
+    "nodemailer": "^10.6.3"
   }
 }
