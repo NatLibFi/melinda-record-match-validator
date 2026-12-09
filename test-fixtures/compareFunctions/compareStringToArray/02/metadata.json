@@ -1,0 +1,8 @@
+{
+    "description": "Return false when array does not contain the string",
+    "string": "sunnuntai",
+    "array": ["maanantai"],
+    "expectedResult": false,
+    "skip": false,
+    "only": false
+}

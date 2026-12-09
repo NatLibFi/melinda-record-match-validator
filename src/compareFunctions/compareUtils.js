@@ -31,8 +31,9 @@ export function compareStringToArray(string, array, prefix = '') {
   debugDev(`${prefix}"%o" vs "%o"`, string, array);
   // true: string found in array
   // false: string not found in array
-  const normalizedString = normalizeStrings(string);
-  const normalizedArray = array.map(value => normalizeStrings(value));
+  // Lowercase both sides after normalization so case-only differences still match
+  const normalizedString = normalizeStrings(string).toLowerCase();
+  const normalizedArray = array.map(value => normalizeStrings(value).toLowerCase());
 
   const found = normalizedArray.filter(value => value === normalizedString);
 

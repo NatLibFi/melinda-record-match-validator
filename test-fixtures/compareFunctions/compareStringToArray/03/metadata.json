@@ -1,0 +1,8 @@
+{
+    "description": "Return true when array contains the string ignoring diacritics",
+    "string": "karsimys",
+    "array": ["kärsimys"],
+    "expectedResult": true,
+    "skip": false,
+    "only": false
+}
