@@ -1,6 +1,6 @@
 {
   "name": "@natlibfi/melinda-record-match-validator",
-  "version": "4.1.0",
+  "version": "4.1.1-alpha.3",
   "description": "Validates if two records matched by melinda-record-matching can be merged and sets merge priority",
   "main": "dist/index.js",
   "repository": {
@@ -40,20 +40,21 @@
   },
   "dependencies": {
     "@natlibfi/marc-record": "^10.0.2",
-    "@natlibfi/melinda-commons": "^15.0.2",
-    "@natlibfi/melinda-record-matching": "^6.0.2",
+    "@natlibfi/melinda-commons": "^15.0.3",
+    "@natlibfi/melinda-record-matching": "^6.0.3",
     "debug": "^4.4.3",
-    "isbn3": "^2.0.10",
-    "moment": "^2.30.1"
+    "isbn3": "^2.0.12",
+    "moment": "^2.31.0"
   },
   "devDependencies": {
     "@natlibfi/fixugen": "^3.0.1",
     "@natlibfi/fixura": "^4.0.1",
     "cross-env": "^10.1.0",
     "esbuild": "^0.28.1",
-    "eslint": "^10.9.1"
+    "eslint": "^10.12.0"
   },
   "overrides": {
-    "nanoid": "^3.3.8"
+    "nanoid": "^3.3.8",
+    "nodemailer": "^10.6.3"
   }
 }
