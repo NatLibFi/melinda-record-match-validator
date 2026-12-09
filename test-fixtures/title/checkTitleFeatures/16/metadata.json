@@ -1,0 +1,40 @@
+{
+    "description": "Return true with a case-only difference between 245 and 245+490 combinations (490-rescue)",
+    "skip": false,
+    "only": false,
+    "recordValuesA": {
+        "title": {
+            "titleFeatures": {
+                "title": "Sunnuntai",
+                "remainderOfTitle": "undefined",
+                "numbersOfPartInSectionOfAWork": [],
+                "namesOfPartInSectionOfAWork": []
+            },
+            "seriesFeatures": [
+                {
+                    "seriesTitle": "Karsein viikko ikinä",
+                    "seriesNumber": "7"
+                }
+            ],
+            "f946Features": []
+        }
+    },
+    "recordValuesB": {
+        "title": {
+            "titleFeatures": {
+                "title": "Karsein viikko ikinä",
+                "remainderOfTitle": "sunnuntai",
+                "numbersOfPartInSectionOfAWork": [],
+                "namesOfPartInSectionOfAWork": []
+            },
+            "seriesFeatures": [
+                {
+                    "seriesTitle": "Karsein viikko ikinä",
+                    "seriesNumber": "7"
+                }
+            ],
+            "f946Features": []
+        }
+    },
+    "expectedResults": true
+}

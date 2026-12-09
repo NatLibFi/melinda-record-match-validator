@@ -1,0 +1,8 @@
+{
+    "description": "Return true when array contains the string with a case-only difference",
+    "string": "sunnuntai",
+    "array": ["Sunnuntai"],
+    "expectedResult": true,
+    "skip": false,
+    "only": false
+}
