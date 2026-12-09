@@ -146,7 +146,7 @@ export function normalizeMelindaId(value) {
 export function isValidNormalizedMelindaId(value) {
   const prefix = getMelindaDefaultPrefix();
   const escapedPrefix = prefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const regexp = new RegExp(`${escapedPrefix}[0-9]{9}$`, 'u');
+  const regexp = new RegExp(`^${escapedPrefix}[0-9]{9}$`, 'u');
   if (regexp.test(value)) {
     return true;
   }

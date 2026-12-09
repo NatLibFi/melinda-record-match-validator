@@ -40,13 +40,12 @@ test('isValidNormalizedMelindaId()', (t) => {
     assert.equal(isValidNormalizedMelindaId('(FI-MELINDA)123456789'), true);
   });
 
-  t.test('accepts (FI-MELINDA) id at end of a longer value', () => {
-    // The regex uses $ (end anchor) but not ^ (start anchor), so it matches
-    // if the string ends with a valid Melinda ID. This is intentionally lenient
-    // to handle edge cases where raw field values might contain surrounding text.
-    // In normal usage, IDs pass through normalizeMelindaId() first which strips
-    // non-matching values, but this documents the function's actual behavior.
-    assert.equal(isValidNormalizedMelindaId('host (FI-MELINDA)123456789'), true);
+  t.test('rejects value with text before the id (start-anchored)', () => {
+    // The regex is start-anchored (^) as well as end-anchored ($), so only a
+    // fully canonical (FI-MELINDA)######### value is accepted. A value that
+    // merely ends with a Melinda ID but carries surrounding text is not a
+    // clean internal ID; splitIds() will classify it as external.
+    assert.equal(isValidNormalizedMelindaId('host (FI-MELINDA)123456789'), false);
   });
 
   t.test('rejects invalid values', () => {
